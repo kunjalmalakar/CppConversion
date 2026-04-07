@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['spots']
+
+roboflow:
+  workspace: tadashi-tlc-analyzer
+  project: spodetector-hdefa
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tadashi-tlc-analyzer/spodetector-hdefa/dataset/6

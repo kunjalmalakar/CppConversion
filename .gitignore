@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.user
+# Build Directories
+build/
+bin/
+obj/
+
+# Executables and Libraries
+*.exe
+*.dll
+*.so
+*.lib
+*.exp
+*.pdb
+
+# Python leftovers (if any)
+__pycache__/
+*.pyc
+.pt
+# Models (Optional: large files are better hosted on LFS or Drive)
+# yolov8n.onnx
+# best_spot3.onnx
+
+# Test Images
+opsir61.jpeg
